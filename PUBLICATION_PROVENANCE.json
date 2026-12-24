@@ -1,0 +1,31 @@
+{
+  "changes": [
+    "Published as v0.9.7: new C 07.00.a module selected from https://github.com/RBirdwatcher/OpenSINT_COREP_SMC2 at c4454fae9961686085f1bc4988bde0a777217051.",
+    "join_for_product_ldm_definitions_COREP_REF.csv (Name, LDM_ENTITY_CODE, LDM_ENTITY_NAME, LINKED_ITEMS, FILTER) is published as join_for_product_il_definitions_COREP_REF.csv in the FINREP layout: Main Table from LDM_ENTITY_CODE, Filter from FILTER, Related Tables from LINKED_ITEMS without the main table.",
+    "Republished as v0.9.8: module version and dependency tags become v0.9.8.",
+    "Republished on FreeBIRDHub as v0.9.8 from BIRD-Software-Solutions freebird.configuration.corep v0.9.8 (8bf4e97149440bdf172f538e8cc70c23eb6f17b8): content unchanged; release repository URLs point at FreeBIRDHub and every dependency is pinned to its FreeBIRDHub v0.9.8 commit.",
+    "Republished as v0.9.9 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.9 commit. v0.9.9 turns round the item links that put the output item in SOURCE: every cube_structure_item_link now runs from an item of its cube link's source cube (SOURCE) to an item of its destination cube (DESTINATION), the cube link's own data-flow direction.",
+    "Republished as v0.9.10 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.10 commit. v0.9.10 stores each routine's Python in ROUTINE.ALGORITHM, as for a logical transformation rule, and its readable label in DESCRIPTION.",
+    "Republished as v0.9.11 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.11 commit. v0.9.11 types every logical transformation rule GEN, as the ECB does for a rule that generates a cube; BirdBench reads what a rule does from its ALGORITHM.",
+    "Republished as v0.9.12 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.12 commit. v0.9.12 removes the report-wide union helpers from FINREP and COREP: their cells filter each product table directly, so nothing read the union.",
+    "Republished as v0.9.13 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.13 commit. v0.9.13 types every routine GEN or DER, the ECB's types for the step a routine serves, instead of HELPER or VALUE, which said how BIRD-EX ran it.",
+    "Republished as v0.9.14 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.14 commit. v0.9.14 names F 04.01 and F 05.01 as the ECB's BIRD export does: template cube F_04.01_OL, data point cubes by their place in the template (F_04.01_R0060_C0010_OL), items <cube>__<variable>, links <destination>__<source>__<slice>, and the ECB's table, header and cell ids.",
+    "Republished as v0.9.15 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.15 commit. v0.9.15 gives every input layer cube the id the ECB's BIRD export gives it, with the _EIL suffix (INSTRMNT_RL_EIL), and its structure items <cube>__<code> (INSTRMNT_RL_EIL__GRSS_CRRYNG_AMNT); the cube links, item links, rules and routines that name them follow. Python names the Django model (INSTRMNT_RL) and is unchanged.",
+    "Republished as v1.0.0 (2026-12-22): Content unchanged. v1.0.0 publishes every module in the dependency closure of freebird.report-release.corep_finrep and freebird.workspace.finrep-all at one version. The 8 shared base modules the two roots held at different releases (v0.9.26 and v0.9.15) are unified on the v0.9.26 state, and the finrep-all modules take its MAINTENANCE_AGENCY_ID convention so that no row names an agency the shared definitions no longer define. No identifier, cell or figure changes.",
+    "Republished as v1.2.1 (2026-12-23). v1.2.1 publishes every active FreeBIRDHub module at one version, each pinning its dependencies to their v1.2.1 commits, and adds the Apache License 2.0 to every repository as LICENSE. Content changes: the copyright and EPL-2.0 header comment is removed from the 51 Python files of freebird.generated-python.derivations and from the short-position derivation in freebird.manual-derivation-extensions.finrep and its copy in freebird.manual-derivation-extensions.f-04-01-f-05-01; and freebird.transformations.f-05-01 drops F 05.01's two TYP_INSTRMNT_147 stub rules on TYP_FNNCL_ASST_INSTRMNT_ANNX_V with their 2 cube links, 8 cube structure item links and 8 value routines. No other artefact changes."
+  ],
+  "module_id": "freebird.configuration.corep",
+  "origin_repository_source": {
+    "commit": "c4454fae9961686085f1bc4988bde0a777217051",
+    "path": "artefacts",
+    "repository_url": "https://github.com/RBirdwatcher/OpenSINT_COREP_SMC2"
+  },
+  "payload_sha256": {
+    "artefacts/joins_configuration/in_scope_reports_COREP_REF.csv": "b7574c28a6b535701681eeba35dfd62c1c75319d244d32641615ec11bdb21d7a",
+    "artefacts/joins_configuration/join_for_product_il_definitions_COREP_REF.csv": "98ba85d34611c64cc73c37c5f451cbb0689e4650590324045265562eed3379c9",
+    "artefacts/joins_configuration/join_for_product_to_reference_category_COREP_REF.csv": "1a602523445110d3acc3c71b2765954fb0fad43b1ae6b5ed2b6466ba1e9a1305"
+  },
+  "publication_release": "v1.2.1",
+  "schema_version": 1,
+  "selection": "The three COREP_REF join configuration files of the source."
+}

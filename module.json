@@ -1,0 +1,52 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "configuration_csv",
+      "output_file": "artefacts/joins_configuration/in_scope_reports_COREP_REF.csv",
+      "row_selector": "whole file",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "semantic_type": "configuration_in_scope_reports_corep_ref",
+      "sha256": "b7574c28a6b535701681eeba35dfd62c1c75319d244d32641615ec11bdb21d7a",
+      "source_file": "artefacts/joins_configuration/in_scope_reports_COREP_REF.csv"
+    },
+    {
+      "artefact_type": "configuration_csv",
+      "output_file": "artefacts/joins_configuration/join_for_product_il_definitions_COREP_REF.csv",
+      "row_selector": "whole file",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "semantic_type": "configuration_join_for_product_il_definitions_corep_ref",
+      "sha256": "98ba85d34611c64cc73c37c5f451cbb0689e4650590324045265562eed3379c9",
+      "source_file": "artefacts/joins_configuration/join_for_product_il_definitions_COREP_REF.csv"
+    },
+    {
+      "artefact_type": "configuration_csv",
+      "output_file": "artefacts/joins_configuration/join_for_product_to_reference_category_COREP_REF.csv",
+      "row_selector": "whole file",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "semantic_type": "configuration_join_for_product_to_reference_category_corep_ref",
+      "sha256": "1a602523445110d3acc3c71b2765954fb0fad43b1ae6b5ed2b6466ba1e9a1305",
+      "source_file": "artefacts/joins_configuration/join_for_product_to_reference_category_COREP_REF.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": []
+  },
+  "dependency_versions": {},
+  "description": "COREP join configuration for C 07.00.a.",
+  "module_id": "freebird.configuration.corep",
+  "module_type": "configuration",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.configuration.corep"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
